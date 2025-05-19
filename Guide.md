@@ -13,7 +13,7 @@
 ### 使い方
 ```cpp
 // オブジェクトを生成する（名前: player  タグ: PLAYER）
-GameObject* player = new GameObject("Player", "PLAYER");
+GameObject* player = new GameObject("player", "PLAYER");
 
 // ゲームオブジェクトにコンポーネントを追加する
 player->AddComponent<Player>();  // プレイヤーコンポーネント
