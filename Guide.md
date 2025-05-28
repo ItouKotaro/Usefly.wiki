@@ -29,7 +29,7 @@ player->GetComponent<Model>()->Load("data\\MODEL\\bench.x");
 ゲームオブジェクトに機能を持たせるためのパーツです  
 それぞれのイベントごとに実行するプログラムを書くことができます  
 
-GameObject::AddComponent\<T>() を使用してゲームオブジェクトにコンポーネントを追加できます
+`GameObject::AddComponent<T>()` を使用してゲームオブジェクトにコンポーネントを追加できます
 
 > 終了時、ゲームオブジェクト消滅時に自動的に破棄されるため、自己で破棄する必要はありません  
 > 破棄したい場合は Object::Destroy関数 を使用してください  
