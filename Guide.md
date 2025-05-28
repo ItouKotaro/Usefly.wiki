@@ -10,7 +10,6 @@
 > 終了時、シーン切り替え時に自動的に破棄されるため、自己で破棄する必要はありません  
 > 破棄したい場合は Object::Destroy関数 を使用してください  
 
-### 例
 ```cpp
 #include "components/3d/model.h"
 
