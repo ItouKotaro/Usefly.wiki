@@ -10,12 +10,14 @@
 終了時、シーン切り替え時に自動的に破棄されるため、自己で破棄する必要はないです  
 破棄したい場合は Object::Destroy関数 を使用してください  
 
-### 使い方
+### 例
 ```cpp
-// オブジェクトを生成する（名前: player  タグ: PLAYER）
-GameObject* player = new GameObject("player", "PLAYER");
+#include "components/3d/model.h"
 
-// ゲームオブジェクトにコンポーネントを追加する
-player->AddComponent<Player>();  // プレイヤーコンポーネント
-player->AddComponent<Camera>();  // カメラコンポーネント
+// オブジェクトを生成する（名前: bench  タグ: PROP）
+GameObject* model = new GameObject("bench", "PROP");
+
+// ゲームオブジェクトにコンポーネントを追加する（3Dモデル）
+player->AddComponent<Model>();
+player->GetComponent<Model>()->Load("data\\MODEL\\bench.x");
 ```
